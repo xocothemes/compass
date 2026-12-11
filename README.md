@@ -42,7 +42,7 @@ Compass is a free Astro theme for product documentation, help centers, and inter
 
 ## Requirements
 
-- Node.js `22.12.0` or newer
+- Node.js `22.23.4` or newer
 - npm
 
 ## Getting Started
